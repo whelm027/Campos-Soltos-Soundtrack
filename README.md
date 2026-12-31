@@ -4,11 +4,10 @@ Instructions:
 
 1. Download soltosoundtrack.zip
 2. Put the soundtrack folder in .breeze/packs
-3. Import the json found in the zip
-Enjoy!
+3. Select the json found in the zip with 'import file' button
 
-Alternate upload:
+Alternate online upload (might not work on all devices):
 
 1. Download the online version .json
-2. Use the import button in the breeze ui and select the json
-3. Done!
+2. Click 'import file' in the breeze ui and select the json
+3. Done! 
